@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen active">
+        <div class="main-frame">
+            <h1 class="school-name">𝑺𝒉𝒂𝒉𝒆𝒆𝒏 𝑺𝒄𝒉𝒐𝒐𝒍 & 𝑪𝒐𝒂𝒄𝒉𝒊𝒏𝒈 𝑪𝒆𝒏𝒕𝒆𝒓</h1>
+            <label for="name-entry">Your Name</label>
+            <input type="text" id="name-entry" class="name-entry">
+            <button id="start-button" class="start-button">Start Game</button>
+        </div>
+        <p class="phone-label">Phone: +92 313 868 2068</p>
+    </div>
+
+    <!-- Main Menu Screen -->
+    <div id="main-menu-screen" class="screen">
+        <div class="container">
+            <button id="math-btn" class="home-button">123</button>
+            <button id="eng-btn" class="home-button">ABC</button>
+        </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen">
+        <div class="main-frame">
+            <div class="question-frame">
+                <p id="question-label"></p>
+                <p id="urdu-question-label" class="urdu-question" title="Click to listen"></p>
+            </div>
+            <div id="options-frame" class="options-frame">
+                <button class="option-button"></button>
+                <button class="option-button"></button>
+                <button class="option-button"></button>
+                <button class="option-button"></button>
+            </div>
+            <p id="feedback-label"></p>
+            <button id="next-btn">Next →</button>
+        </div>
+    </div>
+    
+    <!-- Score Screen -->
+    <div id="score-screen" class="screen">
+        <div class="score-container">
+            <h1>Game Over</h1>
+            <div class="stats-frame">
+                <p id="total-questions"></p>
+                <p id="correct-answers"></p>
+                <p id="wrong-answers"></p>
+                <p id="final-score"></p>
+            </div>
+            <div class="button-frame">
+                <button id="play-again-btn">Play Again</button>
+                <button id="main-menu-btn">Main Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
